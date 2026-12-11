@@ -36,7 +36,9 @@ python 03_probability_monte_carlo.py
 ```
 ## WHY I BUILT THIS
 
-Coming from a combined undergraduate background in Political Science and Information Studies, I built this repository to bridge policy and systems analysis with hands-on mathematical modeling. Coding these algorithms from scratch, rather than relying solely on black-box library calls clarified how abstract derivations translate into real environmental and operational decisions. Seeing two orthogonal principal components capture 93.5% of multi-indicator variance, or watching a Monte Carlo simulation quantify how an intervention cuts threshold exceedance risk from 75.4% to 24.0%, reinforced how essential rigorous math is for clear, evidence-based technical work.
+Why I Built This
+
+With an undergraduate background in Political Science and Information Studies, I built this repository to practise writing core mathematical algorithms in Python rather than relying only on built-in library functions. Coding each formula from scratch made it much easier to see how the equations work on real environmental data, such as watching two principal components capture 93.5% of indicator variance, or seeing a Monte Carlo simulation show an intervention drop threshold exceedance risk from 75.4% to 24.0%.
 
 
 ## Author
